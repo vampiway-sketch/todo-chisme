@@ -1,0 +1,3 @@
+import { createClient } from '@supabase/supabase-js'
+const supabaseUrl = 'https://exdefhywzvcfbdvoserv.supabase.co const supabaseKey = 'sb_publishable_VFQGSP6KOctwks-VlwTsXkg_B5-FPT4E'
+export const supabase = createClient(supabaseUrl, supabaseKey)"
